@@ -1,0 +1,1516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fincortex - Smart Reimbursements, Simplified</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+
+    <!-- Signup Page Section -->
+    <section id="signup" class="signup-section">
+        <div class="signup-container">
+            <div class="signup-card">
+                <div class="signup-header">
+                    <h2>Create your account</h2>
+                    <p>Join Fincortex and streamline your reimbursements</p>
+                </div>
+                
+                <form class="signup-form">
+                    <div class="form-group">
+                        <label for="fullname">Full Name</label>
+                        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="signup-email">Email</label>
+                        <input type="email" id="signup-email" name="email" placeholder="Enter your email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="signup-password">Password</label>
+                        <input type="password" id="signup-password" name="password" placeholder="Create a password" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="confirm-password">Confirm Password</label>
+                        <input type="password" id="confirm-password" name="confirm-password" placeholder="Confirm your password" required>
+                    </div>
+                    
+                    <div class="form-options">
+                        <label class="checkbox-container">
+                            <input type="checkbox" name="terms" required>
+                            <span class="checkmark"></span>
+                            I agree to the <a href="#terms" class="terms-link">Terms of Service</a> and <a href="#privacy" class="terms-link">Privacy Policy</a>
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="signup-submit-btn">Create Account</button>
+                </form>
+                
+                <div class="signup-divider">
+                    <span>or</span>
+                </div>
+                
+                <div class="social-login">
+                    <button class="google-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+                            <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+                            <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+                            <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+                        </svg>
+                        Continue with Google
+                    </button>
+                </div>
+                
+                <div class="signup-footer">
+                    <p>Already have an account? <a href="#login" class="login-link">Sign in</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Separator -->
+    <div class="section-separator"></div>
+
+    <!-- Login Page Section -->
+    <section id="login" class="login-section">
+        <div class="login-container">
+            <div class="login-card">
+                <div class="login-header">
+                    <h2>Welcome back</h2>
+                    <p>Sign in to your Fincortex account</p>
+                </div>
+                
+                <form class="login-form">
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                    </div>
+                    
+                    <div class="form-options">
+                        <label class="checkbox-container">
+                            <input type="checkbox" name="remember">
+                            <span class="checkmark"></span>
+                            Remember me
+                        </label>
+                        <a href="#forgot-password" class="forgot-link">Forgot password?</a>
+                    </div>
+                    
+                    <button type="submit" class="login-submit-btn">Sign In</button>
+                </form>
+                
+                <div class="login-divider">
+                    <span>or</span>
+                </div>
+                
+                <div class="social-login">
+                    <button class="google-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+                            <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+                            <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+                            <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+                        </svg>
+                        Continue with Google
+                    </button>
+                </div>
+                
+                <div class="login-footer">
+                    <p>Don't have an account? <a href="#signup" class="signup-link">Sign up</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Separator -->
+    <div class="section-separator"></div>
+
+    <!-- Navigation Bar Section -->
+    <section class="nav-section">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Fincortex</h2>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#smart-claims" class="nav-link">Smart Claims</a>
+                <a href="#digital-receipts" class="nav-link">Digital Receipts</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-profile">
+                <div class="profile-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 12C14.21 12 16 10.21 16 8C16 5.79 14.21 4 12 4C9.79 4 8 5.79 8 8C8 10.21 9.79 12 12 12ZM12 14C9.33 14 4 15.34 4 18V20H20V18C20 15.34 14.67 14 12 14Z" fill="currentColor"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Separator -->
+    <div class="section-separator"></div>
+
+    <!-- Home Page Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Smart Reimbursements, Simplified.</h1>
+                <p class="hero-subtitle">
+                    Transform your expense management with AI-powered automation. 
+                    Upload receipts, submit claims, and get reimbursed faster than ever before.
+                </p>
+                <button class="cta-btn">Get Started</button>
+            </div>
+        </div>
+        <div class="hero-background"></div>
+    </section>
+
+    <!-- Features Preview Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Smart Receipt Scanning</h3>
+                    <p>AI-powered receipt recognition for instant data extraction</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Instant Processing</h3>
+                    <p>Automated claim processing with real-time status updates</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Secure & Compliant</h3>
+                    <p>Enterprise-grade security with compliance built-in</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Separator -->
+    <div class="section-separator"></div>
+
+    <!-- Smart Claims (Reimburse) Section -->
+    <section id="smart-claims" class="smart-claims-section">
+        <div class="container">
+            <div class="claims-header">
+                <h2>Smart Claims Management</h2>
+                <p>Track and manage your reimbursement claims with AI-powered insights</p>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">📊</div>
+                    <div class="stat-content">
+                        <h3>Total Claims</h3>
+                        <p class="stat-number">24</p>
+                        <p class="stat-change positive">+12% this month</p>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">⏳</div>
+                    <div class="stat-content">
+                        <h3>Pending Claims</h3>
+                        <p class="stat-number">8</p>
+                        <p class="stat-change neutral">Under review</p>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">✅</div>
+                    <div class="stat-content">
+                        <h3>Approved Claims</h3>
+                        <p class="stat-number">16</p>
+                        <p class="stat-change positive">$2,450.00</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="claims-filters">
+                <div class="filter-group">
+                    <label for="status-filter">Status</label>
+                    <select id="status-filter" class="filter-select">
+                        <option value="all">All Status</option>
+                        <option value="pending">Pending</option>
+                        <option value="approved">Approved</option>
+                        <option value="rejected">Rejected</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label for="date-filter">Date Range</label>
+                    <select id="date-filter" class="filter-select">
+                        <option value="all">All Time</option>
+                        <option value="week">This Week</option>
+                        <option value="month">This Month</option>
+                        <option value="quarter">This Quarter</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label for="category-filter">Category</label>
+                    <select id="category-filter" class="filter-select">
+                        <option value="all">All Categories</option>
+                        <option value="travel">Travel</option>
+                        <option value="meals">Meals</option>
+                        <option value="office">Office Supplies</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                
+                <button class="filter-btn">Apply Filters</button>
+            </div>
+            
+            <div class="claims-table-container">
+                <div class="table-header">
+                    <h3>Recent Claims</h3>
+                    <button class="new-claim-btn">+ New Claim</button>
+                </div>
+                
+                <div class="claims-table">
+                    <div class="table-row header">
+                        <div class="table-cell">Date</div>
+                        <div class="table-cell">Category</div>
+                        <div class="table-cell">Description</div>
+                        <div class="table-cell">Amount</div>
+                        <div class="table-cell">Status</div>
+                        <div class="table-cell">Actions</div>
+                    </div>
+                    
+                    <div class="table-row">
+                        <div class="table-cell">Dec 15, 2024</div>
+                        <div class="table-cell">Travel</div>
+                        <div class="table-cell">Flight to NYC Conference</div>
+                        <div class="table-cell">$450.00</div>
+                        <div class="table-cell"><span class="status approved">Approved</span></div>
+                        <div class="table-cell">
+                            <button class="action-btn view">View</button>
+                        </div>
+                    </div>
+                    
+                    <div class="table-row">
+                        <div class="table-cell">Dec 12, 2024</div>
+                        <div class="table-cell">Meals</div>
+                        <div class="table-cell">Client Dinner Meeting</div>
+                        <div class="table-cell">$85.50</div>
+                        <div class="table-cell"><span class="status pending">Pending</span></div>
+                        <div class="table-cell">
+                            <button class="action-btn edit">Edit</button>
+                        </div>
+                    </div>
+                    
+                    <div class="table-row">
+                        <div class="table-cell">Dec 10, 2024</div>
+                        <div class="table-cell">Office</div>
+                        <div class="table-cell">Printer Ink Cartridges</div>
+                        <div class="table-cell">$67.25</div>
+                        <div class="table-cell"><span class="status approved">Approved</span></div>
+                        <div class="table-cell">
+                            <button class="action-btn view">View</button>
+                        </div>
+                    </div>
+                    
+                    <div class="table-row">
+                        <div class="table-cell">Dec 08, 2024</div>
+                        <div class="table-cell">Travel</div>
+                        <div class="table-cell">Hotel Accommodation</div>
+                        <div class="table-cell">$320.00</div>
+                        <div class="table-cell"><span class="status approved">Approved</span></div>
+                        <div class="table-cell">
+                            <button class="action-btn view">View</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Separator -->
+    <div class="section-separator"></div>
+
+    <!-- Digital Receipts (Receipt Scan) Section -->
+    <section id="digital-receipts" class="digital-receipts-section">
+        <div class="container">
+            <div class="receipts-header">
+                <h2>Digital Receipt Management</h2>
+                <p>Upload, scan, and organize your receipts with AI-powered recognition</p>
+            </div>
+            
+            <div class="upload-area">
+                <div class="upload-card">
+                    <div class="upload-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M19 13H13V19H11V13H5V11H11V5H13V11H19V13Z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3>Upload Receipts</h3>
+                    <p>Drag and drop your receipts here or click to browse</p>
+                    <div class="upload-buttons">
+                        <button class="upload-btn primary">Choose Files</button>
+                        <button class="upload-btn secondary">Scan with Camera</button>
+                    </div>
+                    <div class="upload-info">
+                        <p>Supports: JPG, PNG, PDF • Max size: 10MB</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="receipts-stats">
+                <div class="stat-item">
+                    <div class="stat-number">156</div>
+                    <div class="stat-label">Total Receipts</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">$3,247.80</div>
+                    <div class="stat-label">Total Value</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Recognition Rate</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">24</div>
+                    <div class="stat-label">This Month</div>
+                </div>
+            </div>
+            
+            <div class="receipts-filters">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search receipts by merchant, amount, or date..." class="search-input">
+                    <button class="search-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M21 21L16.65 16.65M19 11C19 15.4183 15.4183 19 11 19C6.58172 19 3 15.4183 3 11C3 6.58172 6.58172 3 11 3C15.4183 3 19 6.58172 19 11Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+                
+                <div class="filter-controls">
+                    <select class="filter-select">
+                        <option value="all">All Categories</option>
+                        <option value="travel">Travel</option>
+                        <option value="meals">Meals</option>
+                        <option value="office">Office</option>
+                        <option value="other">Other</option>
+                    </select>
+                    
+                    <select class="filter-select">
+                        <option value="all">All Time</option>
+                        <option value="week">This Week</option>
+                        <option value="month">This Month</option>
+                        <option value="quarter">This Quarter</option>
+                    </select>
+                    
+                    <button class="filter-btn">Apply Filters</button>
+                </div>
+            </div>
+            
+            <div class="receipts-gallery">
+                <div class="gallery-header">
+                    <h3>Recent Receipts</h3>
+                    <div class="view-toggle">
+                        <button class="view-btn active" data-view="grid">Grid</button>
+                        <button class="view-btn" data-view="list">List</button>
+                    </div>
+                </div>
+                
+                <div class="receipts-grid">
+                    <div class="receipt-card">
+                        <div class="receipt-image">
+                            <div class="receipt-placeholder">📄</div>
+                            <div class="receipt-overlay">
+                                <button class="receipt-action">View</button>
+                                <button class="receipt-action">Edit</button>
+                            </div>
+                        </div>
+                        <div class="receipt-info">
+                            <h4>Starbucks Coffee</h4>
+                            <p class="receipt-date">Dec 15, 2024</p>
+                            <p class="receipt-amount">$8.75</p>
+                            <span class="receipt-category travel">Travel</span>
+                        </div>
+                    </div>
+                    
+                    <div class="receipt-card">
+                        <div class="receipt-image">
+                            <div class="receipt-placeholder">📄</div>
+                            <div class="receipt-overlay">
+                                <button class="receipt-action">View</button>
+                                <button class="receipt-action">Edit</button>
+                            </div>
+                        </div>
+                        <div class="receipt-info">
+                            <h4>Uber Ride</h4>
+                            <p class="receipt-date">Dec 14, 2024</p>
+                            <p class="receipt-amount">$23.50</p>
+                            <span class="receipt-category travel">Travel</span>
+                        </div>
+                    </div>
+                    
+                    <div class="receipt-card">
+                        <div class="receipt-image">
+                            <div class="receipt-placeholder">📄</div>
+                            <div class="receipt-overlay">
+                                <button class="receipt-action">View</button>
+                                <button class="receipt-action">Edit</button>
+                            </div>
+                        </div>
+                        <div class="receipt-info">
+                            <h4>Office Depot</h4>
+                            <p class="receipt-date">Dec 13, 2024</p>
+                            <p class="receipt-amount">$45.20</p>
+                            <span class="receipt-category office">Office</span>
+                        </div>
+                    </div>
+                    
+                    <div class="receipt-card">
+                        <div class="receipt-image">
+                            <div class="receipt-placeholder">📄</div>
+                            <div class="receipt-overlay">
+                                <button class="receipt-action">View</button>
+                                <button class="receipt-action">Edit</button>
+                            </div>
+                        </div>
+                        <div class="receipt-info">
+                            <h4>Restaurant XYZ</h4>
+                            <p class="receipt-date">Dec 12, 2024</p>
+                            <p class="receipt-amount">$67.80</p>
+                            <span class="receipt-category meals">Meals</span>
+                        </div>
+                    </div>
+                    
+                    <div class="receipt-card">
+                        <div class="receipt-image">
+                            <div class="receipt-placeholder">📄</div>
+                            <div class="receipt-overlay">
+                                <button class="receipt-action">View</button>
+                                <button class="receipt-action">Edit</button>
+                            </div>
+                        </div>
+                        <div class="receipt-info">
+                            <h4>Gas Station</h4>
+                            <p class="receipt-date">Dec 11, 2024</p>
+                            <p class="receipt-amount">$42.15</p>
+                            <span class="receipt-category travel">Travel</span>
+                        </div>
+                    </div>
+                    
+                    <div class="receipt-card">
+                        <div class="receipt-image">
+                            <div class="receipt-placeholder">📄</div>
+                            <div class="receipt-overlay">
+                                <button class="receipt-action">View</button>
+                                <button class="receipt-action">Edit</button>
+                            </div>
+                        </div>
+                        <div class="receipt-info">
+                            <h4>Amazon Purchase</h4>
+                            <p class="receipt-date">Dec 10, 2024</p>
+                            <p class="receipt-amount">$89.99</p>
+                            <span class="receipt-category office">Office</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="load-more">
+                    <button class="load-more-btn">Load More Receipts</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Separator -->
+    <div class="section-separator"></div>
+
+    <!-- About Us Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-header">
+                <h2>About Fincortex</h2>
+                <p>Revolutionizing expense management through intelligent automation</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-story">
+                    <div class="story-text">
+                        <h3>Our Story</h3>
+                        <p>Founded in 2024, Fincortex emerged from a simple observation: traditional expense management was broken. Teams were drowning in paper receipts, manual data entry, and endless approval cycles. We saw an opportunity to leverage cutting-edge AI technology to transform this cumbersome process into something seamless and intelligent.</p>
+                        
+                        <p>Today, Fincortex serves thousands of businesses worldwide, helping them save time, reduce errors, and gain unprecedented insights into their spending patterns. Our platform processes millions of receipts annually, making expense management a strategic advantage rather than a burden.</p>
+                        
+                        <div class="mission-vision">
+                            <div class="mission">
+                                <h4>Our Mission</h4>
+                                <p>To eliminate the friction in expense management by providing intelligent, automated solutions that empower businesses to focus on what matters most.</p>
+                            </div>
+                            
+                            <div class="vision">
+                                <h4>Our Vision</h4>
+                                <p>To become the global standard for intelligent expense management, where every receipt is automatically processed and every expense decision is data-driven.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="story-image">
+                        <div class="image-placeholder">
+                            <svg width="120" height="120" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                
+
+                
+                <div class="values-section">
+                    <h3>Our Core Values</h3>
+                    <div class="values-grid">
+                        <div class="value-card">
+                            <div class="value-icon">🎯</div>
+                            <h4>Innovation</h4>
+                            <p>We constantly push the boundaries of what's possible with AI and automation technology.</p>
+                        </div>
+                        
+                        <div class="value-card">
+                            <div class="value-icon">🤝</div>
+                            <h4>Trust</h4>
+                            <p>We build secure, reliable solutions that businesses can depend on for their critical financial operations.</p>
+                        </div>
+                        
+                        <div class="value-card">
+                            <div class="value-icon">📊</div>
+                            <h4>Transparency</h4>
+                            <p>We believe in clear, honest communication and providing complete visibility into our processes.</p>
+                        </div>
+                        
+                        <div class="value-card">
+                            <div class="value-icon">🚀</div>
+                            <h4>Excellence</h4>
+                            <p>We strive for perfection in every feature, every interaction, and every customer experience.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="team-section">
+                    <h3>Our Team</h3>
+                    <div class="team-grid">
+                        <div class="team-member">
+                            <div class="member-avatar">
+                                <div class="avatar-placeholder">👨‍💻</div>
+                            </div>
+                            <h4>Mahroz Abbas</h4>
+                            <p class="member-title">Frontend Developer</p>
+                            <p class="member-bio">Expert in modern web technologies, creating intuitive and responsive user interfaces.</p>
+                        </div>
+                        
+                        <div class="team-member">
+                            <div class="member-avatar">
+                                <div class="avatar-placeholder">👨‍💻</div>
+                            </div>
+                            <h4>Bilal Qasir</h4>
+                            <p class="member-title">Backend Developer</p>
+                            <p class="member-bio">Specialized in scalable server architecture and robust API development.</p>
+                        </div>
+                        
+                        <div class="team-member">
+                            <div class="member-avatar">
+                                <div class="avatar-placeholder">👨‍💻</div>
+                            </div>
+                            <h4>Hashir Nasir</h4>
+                            <p class="member-title">Machine Learning Engineer</p>
+                            <p class="member-bio">Focused on developing advanced AI models for receipt recognition and data processing.</p>
+                        </div>
+                        
+                        <div class="team-member">
+                            <div class="member-avatar">
+                                <div class="avatar-placeholder">👨‍💻</div>
+                            </div>
+                            <h4>Adan Akbar</h4>
+                            <p class="member-title">AI Engineer</p>
+                            <p class="member-bio">Specialized in artificial intelligence systems and neural network optimization.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Separator -->
+    <div class="section-separator"></div>
+
+    <!-- Contact Us Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-header">
+                <h2>Get in Touch</h2>
+                <p>Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">📍</div>
+                        <h3>Our Office</h3>
+                        <p>123 Innovation Drive<br>Tech Valley, CA 94000<br>United States</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">📧</div>
+                        <h3>Email Us</h3>
+                        <p>hello@fincortex.com<br>support@fincortex.com<br>sales@fincortex.com</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">📞</div>
+                        <h3>Call Us</h3>
+                        <p>+1 (555) 123-4567<br>Mon - Fri, 9am - 6pm PST<br>24/7 Support Available</p>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <h3 style="text-align: center;">Send us a Message</h3>
+                    <form class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" placeholder="Your Email" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Subject" required style="margin-bottom: 20px;">
+                            <textarea placeholder="Your Message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="contact-submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Separator -->
+    <div class="section-separator"></div>
+
+    <!-- User Profile Dashboard Section -->
+    <section id="user-dashboard" class="user-dashboard-section">
+        <div class="container">
+            <div class="dashboard-header">
+                <h2>User Profile Dashboard</h2>
+                <p>Manage your profile, track expenses, and monitor reimbursement status</p>
+            </div>
+            
+            <div class="dashboard-layout">
+                <!-- Profile Sidebar -->
+                <div class="dashboard-sidebar">
+                    <div class="profile-summary">
+                        <div class="profile-avatar">
+                            <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAiIGhlaWdodD0iODAiIHZpZXdCb3g9IjAgMCA4MCA4MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iNDAiIGN5PSI0MCIgcj0iNDAiIGZpbGw9InVybCgjZ3JhZGllbnQpIi8+CjxwYXRoIGQ9Ik0yNCAzMkMyNCAyNy41ODIyIDI3LjU4MjIgMjQgMzIgMjRIMTQ0QzE0OC40MTggMjQgMTUyIDI3LjU4MjIgMTUyIDMyVjE0NEMxNTIgMTQ4LjQxOCAxNDguNDE4IDE1MiAxNDQgMTUySDMyQzI3LjU4MjIgMTUyIDI0IDE0OC40MTggMjQgMTQ0VjMyWiIgZmlsbD0id2hpdGUiIGZpbGwtb3BhY2l0eT0iMC4xIi8+CjxwYXRoIGQ9Ik04MCA0MEM4MCA2Mi4wOTExIDYyLjA5MTEgODAgNDAgODBDMTcuOTA4NiA4MCAwIDYyLjA5MTEgMCA0MEMwIDE3LjkwODYgMTcuOTA4NiAwIDQwIDBDNjIuMDkxMSAwIDgwIDE3LjkwODYgODAgNDBaIiBmaWxsPSJ1cmwoI2dyYWRpZW50KSIvPgo8ZGVmcz4KPGxpbmVhckdyYWRpZW50IGlkPSJncmFkaWVudCIgeDE9IjAiIHkxPSIwIiB4Mj0iODAiIHkyPSI4MCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgo8c3RvcCBzdG9wLWNvbG9yPSIjMGVhNWU5Ii8+CjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzNiODJmNiIvPgo8L2xpbmVhckdyYWRpZW50Pgo8L2RlZnM+Cjwvc3ZnPgo=" alt="Profile Avatar" class="avatar-image">
+                            <div class="avatar-status online"></div>
+                        </div>
+                        <div class="profile-info">
+                            <h3>John Doe</h3>
+                            <p class="profile-role">Senior Software Engineer</p>
+                            <p class="profile-department">Engineering Department</p>
+                            <p class="profile-email">john.doe@company.com</p>
+                        </div>
+                        <div class="profile-actions">
+                            <button class="profile-edit-btn">Edit Profile</button>
+                        </div>
+                    </div>
+                    
+                    <div class="sidebar-menu">
+                        <a href="#dashboard" class="sidebar-item active">
+                            <span class="sidebar-icon">📊</span>
+                            <span class="sidebar-text">Dashboard</span>
+                            <span class="sidebar-badge">3</span>
+                        </a>
+                        <a href="#claims" class="sidebar-item">
+                            <span class="sidebar-icon">📋</span>
+                            <span class="sidebar-text">My Claims</span>
+                            <span class="sidebar-badge pending">5</span>
+                        </a>
+                        <a href="#receipts" class="sidebar-item">
+                            <span class="sidebar-icon">📱</span>
+                            <span class="sidebar-text">Receipts</span>
+                            <span class="sidebar-badge">12</span>
+                        </a>
+                        <a href="#expenses" class="sidebar-item">
+                            <span class="sidebar-icon">💰</span>
+                            <span class="sidebar-text">Expenses</span>
+                        </a>
+                        <a href="#reports" class="sidebar-item">
+                            <span class="sidebar-icon">📈</span>
+                            <span class="sidebar-text">Reports</span>
+                        </a>
+                        <a href="#settings" class="sidebar-item">
+                            <span class="sidebar-icon">⚙️</span>
+                            <span class="sidebar-text">Settings</span>
+                        </a>
+                        <div class="sidebar-divider"></div>
+                        <a href="#help" class="sidebar-item">
+                            <span class="sidebar-icon">❓</span>
+                            <span class="sidebar-text">Help & Support</span>
+                        </a>
+                        <a href="#logout" class="sidebar-item logout">
+                            <span class="sidebar-icon">🚪</span>
+                            <span class="sidebar-text">Logout</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Main Dashboard Content -->
+                <div class="dashboard-main">
+                    <!-- Quick Actions Bar -->
+                    <div class="quick-actions">
+                        <div class="action-group">
+                            <button class="quick-action-btn primary">
+                                <span class="action-icon">➕</span>
+                                <span class="action-text">New Claim</span>
+                            </button>
+                            <button class="quick-action-btn secondary">
+                                <span class="action-icon">📱</span>
+                                <span class="action-text">Upload Receipt</span>
+                            </button>
+                            <button class="quick-action-btn secondary">
+                                <span class="action-icon">📊</span>
+                                <span class="action-text">View Reports</span>
+                            </button>
+                        </div>
+                        <div class="date-filter">
+                            <select class="period-select">
+                                <option value="this-month">This Month</option>
+                                <option value="last-month">Last Month</option>
+                                <option value="this-quarter">This Quarter</option>
+                                <option value="this-year">This Year</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <!-- Key Performance Metrics -->
+                    <div class="dashboard-stats">
+                        <div class="stat-card">
+                            <div class="stat-header">
+                                <div class="stat-icon">💰</div>
+                                <div class="stat-trend positive">↗ +12%</div>
+                            </div>
+                            <div class="stat-content">
+                                <h3>Total Reimbursed</h3>
+                                <p class="stat-number">$2,450.00</p>
+                                <p class="stat-change">vs $2,180.00 last month</p>
+                            </div>
+                        </div>
+                        
+                        <div class="stat-card">
+                            <div class="stat-header">
+                                <div class="stat-icon">📋</div>
+                                <div class="stat-trend neutral">→ 0%</div>
+                            </div>
+                            <div class="stat-content">
+                                <h3>Pending Claims</h3>
+                                <p class="stat-number">3</p>
+                                <p class="stat-change">2 high priority, 1 under review</p>
+                            </div>
+                        </div>
+                        
+                        <div class="stat-card">
+                            <div class="stat-header">
+                                <div class="stat-icon">✅</div>
+                                <div class="stat-trend positive">↗ +8%</div>
+                            </div>
+                            <div class="stat-content">
+                                <h3>Approval Rate</h3>
+                                <p class="stat-number">95%</p>
+                                <p class="stat-change">12 of 15 claims approved</p>
+                            </div>
+                        </div>
+                        
+                        <div class="stat-card">
+                            <div class="stat-header">
+                                <div class="stat-icon">⏱️</div>
+                                <div class="stat-trend positive">↘ -15%</div>
+                            </div>
+                            <div class="stat-content">
+                                <h3>Avg. Processing</h3>
+                                <p class="stat-number">2.3 days</p>
+                                <p class="stat-change">vs 2.7 days last month</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Recent Claims Overview -->
+                    <div class="recent-claims">
+                        <div class="section-header">
+                            <h3>Recent Claims</h3>
+                            <a href="#all-claims" class="view-all-link">View All Claims →</a>
+                        </div>
+                        <div class="claims-table">
+                            <div class="table-header">
+                                <div class="header-cell">Claim ID</div>
+                                <div class="header-cell">Category</div>
+                                <div class="header-cell">Amount</div>
+                                <div class="header-cell">Submitted</div>
+                                <div class="header-cell">Status</div>
+                                <div class="header-cell">Actions</div>
+                            </div>
+                            <div class="table-body">
+                                <div class="table-row">
+                                    <div class="table-cell">#CLM-001</div>
+                                    <div class="table-cell">
+                                        <span class="category-badge travel">Travel</span>
+                                    </div>
+                                    <div class="table-cell amount">$450.00</div>
+                                    <div class="table-cell">2 hours ago</div>
+                                    <div class="table-cell">
+                                        <span class="status-badge pending">Pending</span>
+                                    </div>
+                                    <div class="table-cell">
+                                        <button class="action-btn view">View</button>
+                                    </div>
+                                </div>
+                                <div class="table-row">
+                                    <div class="table-cell">#CLM-002</div>
+                                    <div class="table-cell">
+                                        <span class="category-badge meals">Meals</span>
+                                    </div>
+                                    <div class="table-cell amount">$85.50</div>
+                                    <div class="table-cell">1 day ago</div>
+                                    <div class="table-cell">
+                                        <span class="status-badge approved">Approved</span>
+                                    </div>
+                                    <div class="table-cell">
+                                        <button class="action-btn view">View</button>
+                                    </div>
+                                </div>
+                                <div class="table-row">
+                                    <div class="table-cell">#CLM-003</div>
+                                    <div class="table-cell">
+                                        <span class="category-badge office">Office</span>
+                                    </div>
+                                    <div class="table-cell amount">$125.00</div>
+                                    <div class="table-cell">3 days ago</div>
+                                    <div class="table-cell">
+                                        <span class="status-badge under-review">Review</span>
+                                    </div>
+                                    <div class="table-cell">
+                                        <button class="action-btn view">View</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Recent Activity Feed -->
+                    <div class="recent-activity">
+                        <div class="section-header">
+                            <h3>Recent Activity</h3>
+                            <a href="#all-activity" class="view-all-link">View All →</a>
+                        </div>
+                        <div class="activity-list">
+                            <div class="activity-item">
+                                <div class="activity-icon approved">✅</div>
+                                <div class="activity-content">
+                                    <h4>Claim Approved</h4>
+                                    <p>Travel expense claim #CLM-001 for $450.00 has been approved by Sarah Johnson</p>
+                                    <div class="activity-meta">
+                                        <span class="activity-time">2 hours ago</span>
+                                        <span class="activity-priority low">Low Priority</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="activity-item">
+                                <div class="activity-icon pending">⏳</div>
+                                <div class="activity-content">
+                                    <h4>Receipt Uploaded</h4>
+                                    <p>New receipt uploaded for $85.50 - Client dinner at Downtown Restaurant</p>
+                                    <div class="activity-meta">
+                                        <span class="activity-time">1 day ago</span>
+                                        <span class="activity-priority medium">Medium Priority</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="activity-item">
+                                <div class="activity-icon completed">💰</div>
+                                <div class="activity-content">
+                                    <h4>Payment Processed</h4>
+                                    <p>Reimbursement payment of $320.00 has been processed and will appear in your account within 2-3 business days</p>
+                                    <div class="activity-meta">
+                                        <span class="activity-time">3 days ago</span>
+                                        <span class="activity-priority low">Completed</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Separator -->
+    <div class="section-separator"></div>
+
+    <!-- Admin Dashboard Section -->
+    <section id="admin-dashboard" class="admin-dashboard-section">
+        <div class="container">
+            <div class="admin-header">
+                <h2>Admin Dashboard</h2>
+                <p>Monitor system performance and manage reimbursement operations</p>
+            </div>
+            
+            <!-- Key Performance Indicators -->
+            <div class="admin-stats">
+                <div class="admin-stat-card">
+                    <div class="stat-icon">📊</div>
+                    <div class="stat-content">
+                        <h3>Total Claims</h3>
+                        <p class="stat-number">2,847</p>
+                        <p class="stat-change positive">+156 this month</p>
+                    </div>
+                </div>
+                
+                <div class="admin-stat-card">
+                    <div class="stat-icon">⏳</div>
+                    <div class="stat-content">
+                        <h3>Pending Review</h3>
+                        <p class="stat-number">89</p>
+                        <p class="stat-change warning">12 high priority</p>
+                    </div>
+                </div>
+                
+                <div class="admin-stat-card">
+                    <div class="stat-icon">💰</div>
+                    <div class="stat-content">
+                        <h3>Monthly Processed</h3>
+                        <p class="stat-number">$127,450.00</p>
+                        <p class="stat-change positive">+$18,230.00 vs last month</p>
+                    </div>
+                </div>
+                
+                <div class="admin-stat-card">
+                    <div class="stat-icon">👥</div>
+                    <div class="stat-content">
+                        <h3>Active Users</h3>
+                        <p class="stat-number">1,247</p>
+                        <p class="stat-change positive">+23 new registrations</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Filter and Search Bar -->
+            <div class="admin-filters">
+                <div class="filter-left">
+                    <div class="search-box">
+                        <input type="text" placeholder="Search claims, users, or transactions..." class="search-input">
+                        <button class="search-btn">🔍</button>
+                    </div>
+                    <select class="filter-select">
+                        <option value="">All Departments</option>
+                        <option value="engineering">Engineering</option>
+                        <option value="sales">Sales</option>
+                        <option value="marketing">Marketing</option>
+                        <option value="hr">Human Resources</option>
+                    </select>
+                    <select class="filter-select">
+                        <option value="">All Statuses</option>
+                        <option value="pending">Pending</option>
+                        <option value="approved">Approved</option>
+                        <option value="rejected">Rejected</option>
+                        <option value="under-review">Under Review</option>
+                    </select>
+                </div>
+                <div class="filter-right">
+                    <button class="filter-btn secondary">Export Data</button>
+                    <button class="filter-btn primary">+ New Claim</button>
+                </div>
+            </div>
+            
+            <!-- Main Data Table -->
+            <div class="admin-table-container">
+                <div class="table-header">
+                    <h3>Recent Claims Overview</h3>
+                    <div class="table-actions">
+                        <span class="table-count">Showing 1-20 of 89 results</span>
+                        <div class="pagination">
+                            <button class="page-btn">←</button>
+                            <span class="page-info">Page 1 of 5</span>
+                            <button class="page-btn">→</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="table-wrapper">
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>Claim ID</th>
+                                <th>Employee</th>
+                                <th>Department</th>
+                                <th>Category</th>
+                                <th>Amount</th>
+                                <th>Submitted</th>
+                                <th >Status</th>
+                                <th colspan="2">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#CLM-2024-001</td>
+                                <td>
+                                    <div class="employee-info">
+                                        <div class="employee-avatar">JD</div>
+                                        <div>
+                                            <div class="employee-name">John Doe</div>
+                                            <div class="employee-email">john.doe@company.com</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="dept-badge engineering">Engineering</span></td>
+                                <td>Travel</td>
+                                <td class="amount">$450.00</td>
+                                <td>2 hours ago</td>
+                                <td><span class="status pending">Pending Review</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <button class="action-btn accept">Accept</button>
+                                        <button class="action-btn reject">Reject</button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#CLM-2024-002</td>
+                                <td>
+                                    <div class="employee-info">
+                                        <div class="employee-avatar">SJ</div>
+                                        <div>
+                                            <div class="employee-name">Sarah Johnson</div>
+                                            <div class="employee-email">sarah.j@company.com</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="dept-badge sales">Sales</span></td>
+                                <td>Meals</td>
+                                <td class="amount">$85.50</td>
+                                <td>4 hours ago</td>
+                                <td><span class="status approved">Approved</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <button class="action-btn view">View</button>
+                                        <button class="action-btn edit">Edit</button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#CLM-2024-003</td>
+                                <td>
+                                    <div class="employee-info">
+                                        <div class="employee-avatar">MR</div>
+                                        <div>
+                                            <div class="employee-name">Mike Rodriguez</div>
+                                            <div class="employee-email">mike.r@company.com</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="dept-badge marketing">Marketing</span></td>
+                                <td>Office Supplies</td>
+                                <td class="amount">$125.00</td>
+                                <td>1 day ago</td>
+                                <td><span class="status under-review">Under Review</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <button class="action-btn accept">Accept</button>
+                                        <button class="action-btn reject">Reject</button>
+                                    </td>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#CLM-2024-004</td>
+                                <td>
+                                    <div class="employee-info">
+                                        <div class="employee-avatar">AL</div>
+                                        <div>
+                                            <div class="employee-name">Alice Lee</div>
+                                            <div class="employee-email">alice.lee@company.com</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="dept-badge hr">HR</span></td>
+                                <td>Software</td>
+                                <td class="amount">$299.00</td>
+                                <td>2 days ago</td>
+                                <td><span class="status rejected">Rejected</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <button class="action-btn view">View</button>
+                                        <button class="action-btn edit">Edit</button>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Separator -->
+    <div class="section-separator"></div>
+
+    <!-- Category & Rules Management Section -->
+    <section id="category-rules" class="category-rules-section">
+        <div class="container">
+            <div class="management-header">
+                <h2>Category & Rules Management</h2>
+                <p>Manage expense categories and automated approval rules</p>
+            </div>
+            
+            <!-- Category Management Section -->
+            <div class="management-section">
+                <div class="section-header">
+                    <h3>Category Management</h3>
+                    <button class="add-btn primary" onclick="openCategoryModal()">Add New Category</button>
+                </div>
+                
+                <div class="table-container">
+                    <table class="management-table">
+                        <thead>
+                            <tr>
+                                <th>Category Name</th>
+                                <th>Description</th>
+                                <th>Default Limit</th>
+                                <th>Status</th>
+                                <th colspan="2">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Travel</td>
+                                <td>Business travel expenses</td>
+                                <td>$500.00</td>
+                                <td><span class="status active">Active</span></td>
+                                <td>
+                                    <button class="action-btn edit">Edit</button>
+                                    <button class="action-btn delete">Delete</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Meals & Entertainment</td>
+                                <td>Client meals, team lunch</td>
+                                <td>$100.00</td>
+                                <td><span class="status active">Active</span></td>
+                                <td>
+                                    <button class="action-btn edit">Edit</button>
+                                    <button class="action-btn delete">Delete</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Office Supplies</td>
+                                <td>Stationery and equipment</td>
+                                <td>$200.00</td>
+                                <td><span class="status active">Active</span></td>
+                                <td>
+                                    <button class="action-btn edit">Edit</button>
+                                    <button class="action-btn delete">Delete</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Software Subscriptions</td>
+                                <td>Annual software licenses </td>
+                                <td>$1,000.00</td>
+                                <td><span class="status inactive">Inactive</span></td>
+                                <td>
+                                    <button class="action-btn edit">Edit</button>
+                                    <button class="action-btn delete">Delete</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+            <!-- Rules Management Section -->
+            <div class="management-section">
+                <div class="section-header">
+                    <h3>Rules Management</h3>
+                    <button class="add-btn primary" onclick="openRuleModal()">Add New Rule</button>
+                </div>
+                
+                <div class="filter-bar">
+                    <div class="search-box">
+                        <input type="text" placeholder="Search rules by name or keyword..." class="search-input">
+                        <button class="search-btn">🔍</button>
+                    </div>
+                    <div class="filter-controls">
+                        <select class="filter-select">
+                            <option value="">All Categories</option>
+                            <option value="travel">Travel</option>
+                            <option value="meals">Meals & Entertainment</option>
+                            <option value="office">Office Supplies</option>
+                            <option value="software">Software Subscriptions</option>
+                        </select>
+                        <button class="filter-btn">Apply Filter</button>
+                    </div>
+                </div>
+                
+                <div class="table-container">
+                    <table class="management-table">
+                        <thead>
+                            <tr>
+                                <th>Rule Name</th>
+                                <th>Category</th>
+                                <th>Condition</th>
+                                <th>Action</span></th>
+                                <th>Status</th>
+                                <th colspan="2">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>High Travel Expense</td>
+                                <td>Travel</td>
+                                <td>Amount > $500</td>
+                                <td><span class="action-type flag">Flag for Review</span></td>
+                                <td><span class="status active">Active</span></td>
+                                <td>
+                                    <button class="action-btn edit">Edit</button>
+                                    <button class="action-btn delete">Delete</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Meal Limit Rule</td>
+                                <td>Meals & Entertainment</td>
+                                <td>Amount > $100</td>
+                                <td><span class="action-type flag">Flag for Review</span></td>
+                                <td><span class="status active">Active</span></td>
+                                <td>
+                                    <button class="action-btn edit">Edit</button>
+                                    <button class="action-btn delete">Delete</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Office Supply Auto-approve</td>
+                                <td>Office Supplies</td>
+                                <td>Amount ≤ $50</td>
+                                <td><span class="action-type auto">Auto-approve</span></td>
+                                <td><span class="status active">Active</span></td>
+                                <td>
+                                    <button class="action-btn edit">Edit</button>
+                                    <button class="action-btn delete">Delete</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Software Subscription Review</td>
+                                <td>Software Subscriptions</td>
+                                <td>Amount > $500</td>
+                                <td><span class="action-type flag">Flag for Review</span></td>
+                                <td><span class="status inactive">Inactive</span></td>
+                                <td>
+                                    <button class="action-btn edit">Edit</button>
+                                    <button class="action-btn delete">Delete</button>
+                                </td>
+                            </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Modal -->
+    <div id="categoryModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Add New Category</h3>
+                <span class="close" onclick="closeCategoryModal()">&times;</span>
+            </div>
+            <form class="modal-form">
+                <div class="form-group">
+                    <label for="category-name">Category Name</label>
+                    <input type="text" id="category-name" name="name" placeholder="Enter category name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="category-description">Description</label>
+                    <textarea id="category-description" name="description" rows="3" placeholder="Enter category description" required></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="category-limit">Default Spending Limit</label>
+                    <input type="number" id="category-limit" name="limit" placeholder="0.00" step="0.01" min="0" required>
+                </div>
+                
+                <div class="modal-actions">
+                    <button type="button" class="btn secondary" onclick="closeCategoryModal()">Cancel</button>
+                    <button type="submit" class="btn primary">Save Category</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Rule Modal -->
+    <div id="ruleModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Add New Rule</h3>
+                <span class="close" onclick="closeRuleModal()">&times;</span>
+            </div>
+            <form class="modal-form">
+                <div class="form-group">
+                    <label for="rule-name">Rule Name</label>
+                    <input type="input" id="rule-name" name="name" placeholder="Enter rule name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="rule-category">Category</label>
+                    <select id="rule-category" name="category" required>
+                        <option value="">Select Category</option>
+                        <option value="travel">Travel</option>
+                        <option value="meals">Meals & Entertainment</option>
+                        <option value="office">Office Supplies</option>
+                        <option value="software">Software Subscriptions</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="rule-condition">Condition</label>
+                    <div class="condition-builder">
+                        <select class="condition-field">
+                            <option value="amount">Amount</option>
+                            <option value="date">Date</option>
+                            <option value="merchant">Merchant</option>
+                        </select>
+                        <select class="condition-operator">
+                            <option value="gt">Greater than</option>
+                            <option value="lt">Less than</option>
+                            <option value="eq">Equals</option>
+                            <option value="contains">Contains</option>
+                        </select>
+                        <input type="text" class="condition-value" placeholder="Enter value">
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="condition-value">Action</label>
+                    <select id="rule-action" name="action" required>
+                        <option value="">Select Action</option>
+                        <option value="auto">Auto-approve</option>
+                        <option value="flag">Flag for Review</option>
+                    </select>
+                </div>
+                
+                <div class="modal-actions">
+                    <button type="button" class="btn secondary" onclick="closeCategoryModal()">Cancel</button>
+                    <button type="submit" class="btn primary">Save Rule</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Section Separator -->
+    <div class="section-separator"></div>
+
+    <!-- Footer Section -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <h3>Fincortex</h3>
+                        <p>Smart Reimbursements, Simplified.</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">🐦</a>
+                        <a href="#" class="social-link">💼</a>
+                        <a href="#" class="social-link">📸</a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>About</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about">Our Story</a></li>
+                        <li><a href="#about">Mission & Vision</a></li>
+                        <li><a href="#about">Team</a></li>
+                        <li><a href="#about">Careers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#smart-claims">Smart Claims</a></li>
+                        <li><a href="#digital-receipts">Digital Receipts</a></li>
+                        <li><a href="#user-dashboard">Dashboard</a></li>
+                        <li><a href="#contact">Support</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">API Documentation</a></li>
+                        <li><a href="#">Status Page</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <p>&copy; 2024 Fincortex. All rights reserved.</p>
+                    <div class="legal-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Modals -->
+    <script>
+        function openCategoryModal() {
+            document.getElementById('categoryModal').style.display = 'block';
+        }
+        
+        function closeCategoryModal() {
+            document.getElementById('categoryModal').style.display = 'none';
+        }
+        
+        function openRuleModal() {
+            document.getElementById('ruleModal').style.display = 'block';
+        }
+        
+        function closeRuleModal() {
+            document.getElementById('ruleModal').style.display = 'none';
+        }
+        
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            if (event.target.classList.contains('modal')) {
+                event.target.style.display = 'none';
+            }
+        }
+    </script>
+</body>
+</html> 
